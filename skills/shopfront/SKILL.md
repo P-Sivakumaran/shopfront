@@ -25,6 +25,8 @@ Ask which repo is the standard, or pick the README with the most structure and p
 - how badges look,
 - what each section contains.
 
+See `../../examples/still-HOUSE.md` for a finished one.
+
 Keep what is the house's (layout, voice, badge style) separate from what is the flagship's own (its name, colors, logo). Each repo keeps its own name and accent color.
 
 ### 2. Audit the portfolio
@@ -39,8 +41,10 @@ Run `scripts/audit.sh <folder>` on the folder that holds the repos. For each rep
 
 Then add visibility from `gh repo list <owner> --json name,visibility,isFork`.
 
+Also list the user's repos that aren't cloned locally (`gh repo list`), so the audit covers everything they own.
+
 Leave out:
-- forks the user didn't change,
+- forks that are mostly someone else's work,
 - repos owned by someone else,
 - repos with no remote (rewrite them locally, but there is nothing to push),
 - the flagship itself.
@@ -58,6 +62,9 @@ Show the scorecard as a table ranked worst first, then ask the user to confirm t
    - every relative link and image path resolves,
    - every badge is backed,
    - the quick start ran.
+   - The CI badge is green: run `gh run list -w <file> -b <default> -L1`. On a private repo, use GitHub's own `actions/workflows/<file>/badge.svg`, because shields.io shows "repo not found".
+   - Repo rules in `CLAUDE.md` or `AGENTS.md` are followed.
+   - Any app or server you started is stopped.
 7. Commit on `docs/readme`, push, and open a pull request. The body says what changed, and which pictures need a human look.
 
 ### 4. Report
