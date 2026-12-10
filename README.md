@@ -1,5 +1,7 @@
 # shopfront
 
+<p align="center"><img src="docs/images/before-after.png" alt="Gallia's README before and after shopfront: a wall of setup notes becomes a screenshot, badges, a pitch, an honest note and a feature list" width="820"></p>
+
 <p>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f0c448?style=flat-square&labelColor=100e0a" alt="License: MIT"></a>
   <img src="https://img.shields.io/badge/agent_skill-SKILL.md-f0c448?style=flat-square&labelColor=100e0a" alt="Agent skill">
@@ -18,6 +20,8 @@ Make every repo you own look like your best one. shopfront is an agent skill. It
 - Captures pictures with demo data, then checks each one for names, emails, tokens and paths before it's committed.
 - Checks every claim: it runs the quick start, adds a badge only if there's a file behind it, and drops features it can't find in the code.
 
+Example output, with made-up repo names:
+
 ```text
 $ skills/shopfront/scripts/audit.sh ~/Projects my-github-name
 repo            readme  images  broken  badges  unbacked  license  ci  state
@@ -26,6 +30,11 @@ dashboard       111     0       0       0       -         no       0   feature/c
 job-tracker     234     0       1       0       -         no       1   main
 cli-tool        36      0       0       0       -         no       0   main no-remote
 ```
+
+## See it
+
+- [Gallia's README pull request](https://github.com/P-Sivakumaran/gallia/pull/125): the before and after above.
+- [`examples/still-HOUSE.md`](examples/still-HOUSE.md): the house style shopfront took from [still](https://github.com/P-Sivakumaran/still).
 
 ## Install
 
