@@ -37,4 +37,4 @@ Other agents that read `SKILL.md` files can load `skills/shopfront/` the same wa
 
 ## How it differs
 
-Other README skills improve one repo against a generic checklist. shopfront works across all your repos at once, takes its style from your own work, and won't commit a picture that hasn't been checked for personal data.
+Most README skills improve one repo against a generic checklist. shopfront works across all your repos at once, takes its style from your own work, and won't commit a picture that hasn't been checked for personal data.
