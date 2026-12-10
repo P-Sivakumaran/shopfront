@@ -1,5 +1,10 @@
 # shopfront
 
+<p>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-f0c448?style=flat-square&labelColor=100e0a" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/agent_skill-SKILL.md-f0c448?style=flat-square&labelColor=100e0a" alt="Agent skill">
+</p>
+
 Make every repo you own look like your best one. shopfront is an agent skill. It audits your repos, takes the house style from the README you're proudest of, and rewrites the rest to match. Every picture is a real capture, every badge has something behind it, and no personal data goes public.
 
 > [!NOTE]
@@ -27,7 +32,7 @@ cli-tool        36      0       0       0       -         no       0   main no-r
 For Claude Code:
 
 ```sh
-git clone https://github.com/OWNER/shopfront.git
+git clone https://github.com/P-Sivakumaran/shopfront.git
 ln -s "$PWD/shopfront/skills/shopfront" ~/.claude/skills/shopfront
 ```
 
@@ -38,3 +43,7 @@ Other agents that read `SKILL.md` files can load `skills/shopfront/` the same wa
 ## How it differs
 
 Most README skills improve one repo against a generic checklist. shopfront works across all your repos at once, takes its style from your own work, and won't commit a picture that hasn't been checked for personal data.
+
+## License
+
+[MIT](LICENSE).
